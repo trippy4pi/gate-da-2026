@@ -1,5 +1,5 @@
 GATE 2026 Directory Structure
-Generated on: Sun Feb  8 02:33:17 PM IST 2026
+Generated on: Sun Feb  8 03:02:12 PM IST 2026
 ---------------------------------
 /home/terraformerabhi/Desktop/GATE_2026/
 ├── 00_Syllabus_and_Info/
@@ -66,6 +66,7 @@ Generated on: Sun Feb  8 02:33:17 PM IST 2026
 │   ├── requirements.txt
 │   └── update_structure.sh*
 ├── DIRECTORY_STRUCTURE.txt
+├── GITHUB_INSTRUCTIONS.md
 ├── README.md
 └── Study_Log.md
 ---------------------------------
