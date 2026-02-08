@@ -1,0 +1,114 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>04_Artificial_Intelligence.md</title>
+        <style>
+            body {
+                font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+                line-height: 1.6;
+                padding: 40px;
+                max-width: 900px;
+                margin: 0 auto;
+                color: #24292e;
+                font-size: 16px;
+            }
+            h1, h2, h3 { border-bottom: 1px solid #eaecef; padding-bottom: 0.3em; margin-top: 24px; }
+            code { background-color: #f6f8fa; padding: 0.2em 0.4em; border-radius: 3px; font-family: SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace; }
+            pre { background-color: #f6f8fa; padding: 16px; overflow: auto; border-radius: 3px; }
+            blockquote { border-left: 0.25em solid #dfe2e5; color: #6a737d; padding: 0 1em; }
+            
+            /* Enhanced Table Styling */
+            table { 
+                border-collapse: collapse; 
+                width: 100%; 
+                margin-bottom: 20px; 
+                margin-top: 20px;
+                box-shadow: 0 1px 3px rgba(0,0,0,0.1); 
+            }
+            th, td { 
+                padding: 12px 15px; 
+                border: 1px solid #e1e4e8; 
+                text-align: left; 
+            }
+            th { 
+                background-color: #f1f8ff; 
+                font-weight: 600; 
+                color: #24292e;
+                border-bottom: 2px solid #e1e4e8;
+            }
+            tr:nth-child(even) { background-color: #f8f8f8; }
+            tr:hover { background-color: #f1f1f1; }
+            a { color: #0366d6; text-decoration: none; }
+            a:hover { text-decoration: underline; }
+        </style>
+    </head>
+    <body>
+        <h1>🧠 Day 4: Artificial Intelligence (GATE DA)</h1>
+<blockquote>
+<p><strong>Weightage</strong>: ~8-10 Marks | <strong>Key Focus</strong>: Search (A*), Minimax</p>
+</blockquote>
+<hr />
+<h2>1. Search Algorithms</h2>
+<p>Finding a path from Start to Goal.</p>
+<ul>
+<li><strong>Uninformed (Blind)</strong>:
+<ul>
+<li><strong>BFS (Breadth-First)</strong>: Explores level by level. Optimal for shortest path (unweighted). Queue ($FIFO$).</li>
+<li><strong>DFS (Depth-First)</strong>: Explores deep as possible. Not optimal. Stack ($LIFO$).</li>
+</ul>
+</li>
+<li><strong>Informed (Heuristic)</strong>:
+<ul>
+<li><em><em>A</em> Search</em>*: Uses $f(n) = g(n) + h(n)$.
+<ul>
+<li>$g(n)$: Cost so far.</li>
+<li>$h(n)$: Estimated cost to goal (Heuristic).</li>
+<li><strong>Optimal?</strong> Yes, IF $h(n)$ is <strong>Admissible</strong> (never overestimates).</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h2>2. Adversarial Search (Games)</h2>
+<ul>
+<li><strong>Minimax Algorithm</strong>: For 2-player zero-sum games (Chess, Tic-Tac-Toe).
+<ul>
+<li><strong>MAX</strong>: Tries to maximize score.</li>
+<li><strong>MIN</strong>: Tries to minimize MAX's score.</li>
+</ul>
+</li>
+<li><strong>Alpha-Beta Pruning</strong>: Optimization.
+<ul>
+<li><strong>$\alpha$</strong>: Best choice for MAX found so far.</li>
+<li><strong>$\beta$</strong>: Best choice for MIN found so far.</li>
+<li><strong>Prune if</strong>: $\alpha \ge \beta$.</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h2>3. Logic &amp; Reasoning</h2>
+<ul>
+<li><strong>Propositional Logic</strong>: Boolean logic ($P \land Q \to R$).
+<ul>
+<li><strong>Satisfiable</strong>: True for at least one model.</li>
+<li><strong>Valid (Tautology)</strong>: True for ALL models.</li>
+</ul>
+</li>
+<li><strong>Predicate Logic (First-Order)</strong>: Adds Quantifiers ($\forall$ For all, $\exists$ Exists).
+<ul>
+<li>Example: $\forall x (Human(x) \to Mortal(x))$.</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h3>🧪 Practice Question Tip</h3>
+<p><strong>Q</strong>: In A* search, if $h(n)$ overestimates the cost, is it optimal?<br />
+<strong>Sol</strong>: <strong>No</strong>. For A* to guarantee optimality, the heuristic $h(n)$ must be <strong>Admissible</strong> ($h(n) \le \text{true cost}$) and <strong>Consistent</strong>.</p>
+
+    </body>
+    </html>
+    

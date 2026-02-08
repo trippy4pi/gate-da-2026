@@ -1,0 +1,25 @@
+7-Day Crash Course for GATE Data Science & AI (2026)
+
+Goal: Maximize marks in the remaining 7 days by focusing on high-weightage topics.
+Exam Date: Sunday, Feb 15, 2026 (Afternoon Session)
+
+--------------------------------------------------------------------------------
+SCHEDULE
+--------------------------------------------------------------------------------
+Date       | Day | Subject Focus       | Key Topics
+-----------|-----|---------------------|------------------------------------------
+Feb 08     | Sun | Linear Algebra      | Vector Spaces, Eigenvalues/Vectors, SVD, Matrix Decompositions
+Feb 09     | Mon | Probability & Stats | Distributions, Expectation, Bayes Theorem, Central Limit Theorem
+Feb 10     | Tue | Machine Learning    | Supervised (Regression/Classification), Unsupervised (Clustering/PCA), Bias-Variance
+Feb 11     | Wed | Prog., DS & Algo    | Python, Stacks/Queues/Trees, Searching/Sorting, Time Complexity
+Feb 12     | Thu | AI & Database       | Search Algorithms (A*), Logistics, ER Models, SQL, Normalization
+Feb 13     | Fri | Calculus & Mock     | Optimization (Gradient Descent), Mock Test 1 Analysis
+Feb 14     | Sat | Revision & Aptitude | Formulas, General Aptitude, Quick Revision
+Feb 15     | Sun | EXAM DAY            | Relax, Light Review, Exam (2:30 PM)
+
+--------------------------------------------------------------------------------
+STRATEGY
+--------------------------------------------------------------------------------
+1. Iterative Learning: I (Antigravity) will explain a concept, give you a quick example, and then a practice problem.
+2. Live Notes: We will co-create notes in '04_Notes'.
+3. Code: We will write Python snippets for concepts (e.g., SVD, Gradient Descent) to solidify understanding.

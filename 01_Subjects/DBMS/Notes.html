@@ -1,0 +1,109 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>06_DBMS.md</title>
+        <style>
+            body {
+                font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+                line-height: 1.6;
+                padding: 40px;
+                max-width: 900px;
+                margin: 0 auto;
+                color: #24292e;
+                font-size: 16px;
+            }
+            h1, h2, h3 { border-bottom: 1px solid #eaecef; padding-bottom: 0.3em; margin-top: 24px; }
+            code { background-color: #f6f8fa; padding: 0.2em 0.4em; border-radius: 3px; font-family: SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace; }
+            pre { background-color: #f6f8fa; padding: 16px; overflow: auto; border-radius: 3px; }
+            blockquote { border-left: 0.25em solid #dfe2e5; color: #6a737d; padding: 0 1em; }
+            
+            /* Enhanced Table Styling */
+            table { 
+                border-collapse: collapse; 
+                width: 100%; 
+                margin-bottom: 20px; 
+                margin-top: 20px;
+                box-shadow: 0 1px 3px rgba(0,0,0,0.1); 
+            }
+            th, td { 
+                padding: 12px 15px; 
+                border: 1px solid #e1e4e8; 
+                text-align: left; 
+            }
+            th { 
+                background-color: #f1f8ff; 
+                font-weight: 600; 
+                color: #24292e;
+                border-bottom: 2px solid #e1e4e8;
+            }
+            tr:nth-child(even) { background-color: #f8f8f8; }
+            tr:hover { background-color: #f1f1f1; }
+            a { color: #0366d6; text-decoration: none; }
+            a:hover { text-decoration: underline; }
+        </style>
+    </head>
+    <body>
+        <h1>🗄️ Day 6: DBMS &amp; SQL (GATE DA)</h1>
+<blockquote>
+<p><strong>Weightage</strong>: ~8-10 Marks | <strong>Key Focus</strong>: Normalization, SQL Joins</p>
+</blockquote>
+<hr />
+<h2>1. ER Model &amp; Relational Model</h2>
+<ul>
+<li><strong>Entity</strong>: Real-world object (Student).</li>
+<li><strong>Attribute</strong>: Property (ID, Name).</li>
+<li><strong>Relationship</strong>: Association (Enrolled).
+<ul>
+<li><strong>1:1</strong>: One-to-One.</li>
+<li><strong>1:N</strong>: One-to-Many.</li>
+<li><strong>M:N</strong>: Many-to-Many.</li>
+</ul>
+</li>
+<li><strong>Keys</strong>:
+<ul>
+<li><strong>Primary Key</strong>: Unique identifier. Not Null.</li>
+<li><strong>Foreign Key</strong>: Links to another table's PK.</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h2>2. Normalization</h2>
+<p>Eliminating Redundancy.</p>
+<ul>
+<li><strong>1NF</strong>: Atomic values. (No multi-valued attributes).</li>
+<li><strong>2NF</strong>: 1NF + No Partial Dependency (All non-prime attributes depend on FULL candidate key).</li>
+<li><strong>3NF</strong>: 2NF + No Transitive Dependency (Non-prime $\to$ Non-prime is bad!).</li>
+<li><strong>BCNF</strong>: Stronger 3NF. For every FD $X \to Y$, $X$ must be a Super Key.</li>
+</ul>
+<hr />
+<h2>3. SQL (Structured Query Language)</h2>
+<ul>
+<li><strong>DML</strong>: SELECT, INSERT, UPDATE, DELETE.</li>
+<li><strong>DDL</strong>: CREATE, ALTER, DROP.</li>
+<li><strong>Joins</strong>:
+<ul>
+<li><strong>Inner Join</strong>: Matches in both.</li>
+<li><strong>Left Join</strong>: All from Left + Matches.</li>
+<li><strong>Cross Join</strong>: Cartesian Product.</li>
+</ul>
+</li>
+</ul>
+<h3>Transaction Management (ACID)</h3>
+<ul>
+<li><strong>Atomicity</strong>: All or Nothing.</li>
+<li><strong>Consistency</strong>: Database remains valid.</li>
+<li><strong>Isolation</strong>: Transactions don't interfere.</li>
+<li><strong>Durability</strong>: Changes are permanent.</li>
+</ul>
+<p><strong>Conflict Serializability</strong>: A schedule is conflict serializable if it can be transformed into a serial schedule by swapping non-conflicting operations. Checked using Precedence Graph (if Acyclic $\to$ Serializable).</p>
+<hr />
+<h3>🧪 Practice Question Tip</h3>
+<p><strong>Q</strong>: Count rows in <code>A CROSS JOIN B</code> if A has 5 rows, B has 4 rows.<br />
+<strong>Sol</strong>: $5 \times 4 = 20$. Cartesian product multiplies row counts.</p>
+
+    </body>
+    </html>
+    

@@ -1,0 +1,105 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>02_Probability.md</title>
+        <style>
+            body {
+                font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+                line-height: 1.6;
+                padding: 40px;
+                max-width: 900px;
+                margin: 0 auto;
+                color: #24292e;
+                font-size: 16px;
+            }
+            h1, h2, h3 { border-bottom: 1px solid #eaecef; padding-bottom: 0.3em; margin-top: 24px; }
+            code { background-color: #f6f8fa; padding: 0.2em 0.4em; border-radius: 3px; font-family: SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace; }
+            pre { background-color: #f6f8fa; padding: 16px; overflow: auto; border-radius: 3px; }
+            blockquote { border-left: 0.25em solid #dfe2e5; color: #6a737d; padding: 0 1em; }
+            
+            /* Enhanced Table Styling */
+            table { 
+                border-collapse: collapse; 
+                width: 100%; 
+                margin-bottom: 20px; 
+                margin-top: 20px;
+                box-shadow: 0 1px 3px rgba(0,0,0,0.1); 
+            }
+            th, td { 
+                padding: 12px 15px; 
+                border: 1px solid #e1e4e8; 
+                text-align: left; 
+            }
+            th { 
+                background-color: #f1f8ff; 
+                font-weight: 600; 
+                color: #24292e;
+                border-bottom: 2px solid #e1e4e8;
+            }
+            tr:nth-child(even) { background-color: #f8f8f8; }
+            tr:hover { background-color: #f1f1f1; }
+            a { color: #0366d6; text-decoration: none; }
+            a:hover { text-decoration: underline; }
+        </style>
+    </head>
+    <body>
+        <h1>🎲 Day 2: Probability &amp; Statistics (GATE DA)</h1>
+<blockquote>
+<p><strong>Weightage</strong>: ~10-14 Marks | <strong>Key Focus</strong>: Bayes, Normal Dist., CLT</p>
+</blockquote>
+<hr />
+<h2>1. Probability Basics</h2>
+<ul>
+<li><strong>Axioms</strong>: $0 \le P(E) \le 1$, $P(S)=1$, $P(A \cup B) = P(A) + P(B)$ (Mutually Exclusive).</li>
+<li><strong>Conditional Probability</strong>: $P(A|B) = \frac{P(A \cap B)}{P(B)}$.</li>
+<li><strong>Independence</strong>: $P(A \cap B) = P(A) \cdot P(B)$.</li>
+</ul>
+<hr />
+<h2>2. Bayes' Theorem (Crucial!)</h2>
+<p>Updating belief based on new evidence.</p>
+<p>$$ P(A|B) = \frac{P(B|A) \cdot P(A)}{P(B)} $$</p>
+<ul>
+<li><strong>Prior</strong>: $P(A)$ (Initial belief).</li>
+<li><strong>Likelihood</strong>: $P(B|A)$ (Chance of evidence given A).</li>
+<li><strong>Posterior</strong>: $P(A|B)$ (Updated belief).</li>
+</ul>
+<hr />
+<h2>3. Random Variables</h2>
+<h3>Discrete (Sum $\sum$)</h3>
+<ul>
+<li><strong>Bernoulli</strong>: 0 or 1. Mean $p$, Var $p(1-p)$.</li>
+<li><strong>Binomial</strong>: $n$ trials. Mean $np$, Var $np(1-p)$.</li>
+<li><strong>Poisson</strong>: Events in time/space. Mean $\lambda$, Var $\lambda$.
+<ul>
+<li><em>Tip</em>: Use Poisson to approximate Binomial when $n \to \infty, p \to 0$.</li>
+</ul>
+</li>
+</ul>
+<h3>Continuous (Integral $\int$)</h3>
+<ul>
+<li><strong>Uniform</strong>: Constant prob over $[a, b]$. Mean $\frac{a+b}{2}$.</li>
+<li><strong>Exponential</strong>: Time between events. Memoryless property! $f(x) = \lambda e^{-\lambda x}$.</li>
+<li><strong>Normal (Gaussian)</strong>: Bell curve. Mean $\mu$, Var $\sigma^2$.
+<ul>
+<li><strong>Standard Normal ($Z$)</strong>: $\mu=0, \sigma=1$.</li>
+<li><strong>68-95-99.7 Rule</strong>: 68% data within $1\sigma$, 95% within $2\sigma$.</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h2>4. Central Limit Theorem (CLT)</h2>
+<p>Usually the answer to &quot;What is the distribution of the sample mean?&quot;<br />
+<strong>Statement</strong>: For <em>any</em> population with mean $\mu$ and finite variance $\sigma^2$, the distribution of the sample mean ($\bar{X}$) approaches a <strong>Normal Distribution</strong> as sample size $n \to \infty$.</p>
+<p>$$ \bar{X} \sim N\left(\mu, \frac{\sigma}{\sqrt{n}}\right) $$</p>
+<hr />
+<h3>🧪 Practice Question Tip</h3>
+<p><strong>Q</strong>: A coin is tossed 10 times. Prob of getting exact 5 heads?<br />
+<strong>Sol</strong>: Binary outcome $\to$ Binomial Distribution ($n=10, p=0.5, k=5$).<br />
+$$ P(X=5) = \binom{10}{5} (0.5)^5 (0.5)^5 = \frac{252}{1024} \approx 0.246 $$</p>
+
+    </body>
+    </html>
+    

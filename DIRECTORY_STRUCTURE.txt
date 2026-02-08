@@ -1,0 +1,71 @@
+GATE 2026 Directory Structure
+Generated on: Sun Feb  8 02:33:17 PM IST 2026
+---------------------------------
+/home/terraformerabhi/Desktop/GATE_2026/
+├── 00_Syllabus_and_Info/
+│   ├── 7_Day_Crash_Course.txt
+│   └── DA_2026_Syllabus.pdf
+├── 01_Subjects/
+│   ├── Algorithms/
+│   │   ├── Notes.md
+│   │   └── Syllabus_Tracker.md
+│   ├── Artificial_Intelligence/
+│   │   ├── Notes.md
+│   │   └── Syllabus_Tracker.md
+│   ├── Calculus/
+│   ├── DBMS/
+│   │   ├── Notes.md
+│   │   └── Syllabus_Tracker.md
+│   ├── General_Aptitude/
+│   ├── Linear_Algebra/
+│   │   ├── Notes.md
+│   │   └── Syllabus_Tracker.md
+│   ├── Machine_Learning/
+│   │   ├── Notes.md
+│   │   └── Syllabus_Tracker.md
+│   ├── Probability/
+│   │   ├── Notes.md
+│   │   └── Syllabus_Tracker.md
+│   └── Programming_and_DS/
+├── 02_Previous_Year_Questions/
+│   ├── 2024/
+│   │   └── DA2024.pdf
+│   └── 2025/
+│       └── DA2025.pdf
+├── 03_Mock_Tests/
+│   ├── Mock_Test_1/
+│   │   └── Question_Paper.md
+│   ├── Mock_Test_2/
+│   │   └── Question_Paper.md
+│   ├── Mock_Test_3/
+│   │   └── Question_Paper.md
+│   ├── Mock_Test_4/
+│   │   └── Question_Paper.md
+│   └── Mock_Test_5/
+│       └── Question_Paper.md
+├── 04_Notes/
+│   └── External/
+│       ├── Linear_Algebra_Review_Stanford.pdf
+│       ├── ML_Supervised_Learning_Stanford.pdf
+│       ├── Probability_Review_Stanford.pdf
+│       └── Recommended_Resources.md
+├── 05_Resources/
+│   ├── Formula_Sheet.md
+│   ├── Python_Data_Science_Cheat_Sheet.pdf
+│   └── README.md
+├── 06_Practice_Code/
+│   ├── Linear_Algebra/
+│   │   └── 1_svd_demo.py
+│   ├── Machine_Learning/
+│   │   └── 1_gradient_descent.py
+│   └── Probability/
+│       └── 1_clt_sim.py
+├── _Dependencies/
+│   ├── AI_CONTEXT.md
+│   ├── render_md.py
+│   ├── requirements.txt
+│   └── update_structure.sh*
+├── DIRECTORY_STRUCTURE.txt
+├── README.md
+└── Study_Log.md
+---------------------------------

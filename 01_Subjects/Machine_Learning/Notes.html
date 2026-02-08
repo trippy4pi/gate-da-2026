@@ -1,0 +1,118 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>03_Machine_Learning.md</title>
+        <style>
+            body {
+                font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+                line-height: 1.6;
+                padding: 40px;
+                max-width: 900px;
+                margin: 0 auto;
+                color: #24292e;
+                font-size: 16px;
+            }
+            h1, h2, h3 { border-bottom: 1px solid #eaecef; padding-bottom: 0.3em; margin-top: 24px; }
+            code { background-color: #f6f8fa; padding: 0.2em 0.4em; border-radius: 3px; font-family: SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace; }
+            pre { background-color: #f6f8fa; padding: 16px; overflow: auto; border-radius: 3px; }
+            blockquote { border-left: 0.25em solid #dfe2e5; color: #6a737d; padding: 0 1em; }
+            
+            /* Enhanced Table Styling */
+            table { 
+                border-collapse: collapse; 
+                width: 100%; 
+                margin-bottom: 20px; 
+                margin-top: 20px;
+                box-shadow: 0 1px 3px rgba(0,0,0,0.1); 
+            }
+            th, td { 
+                padding: 12px 15px; 
+                border: 1px solid #e1e4e8; 
+                text-align: left; 
+            }
+            th { 
+                background-color: #f1f8ff; 
+                font-weight: 600; 
+                color: #24292e;
+                border-bottom: 2px solid #e1e4e8;
+            }
+            tr:nth-child(even) { background-color: #f8f8f8; }
+            tr:hover { background-color: #f1f1f1; }
+            a { color: #0366d6; text-decoration: none; }
+            a:hover { text-decoration: underline; }
+        </style>
+    </head>
+    <body>
+        <h1>🤖 Day 3: Machine Learning (GATE DA)</h1>
+<blockquote>
+<p><strong>Weightage</strong>: ~11-12 Marks | <strong>Key Focus</strong>: SVM, PCA, Clustering</p>
+</blockquote>
+<hr />
+<h2>1. Supervised Learning</h2>
+<p>Training with Labeled Data ($X, Y$).</p>
+<ul>
+<li><strong>Regression</strong>: Predict continuous value (House Price).
+<ul>
+<li><strong>Linear Regression</strong>: Minimize Mean Squared Error (MSE).</li>
+<li><strong>Ridge/Lasso</strong>: Regularization to prevent Overfitting.</li>
+</ul>
+</li>
+<li><strong>Classification</strong>: Predict category (Spam/Not Spam).
+<ul>
+<li><strong>Logistic Regression</strong>: Uses Sigmoid function $\sigma(z) = \frac{1}{1+e^{-z}}$.</li>
+<li><strong>Naive Bayes</strong>: Based on Bayes Theorem. Assumes feature independence.</li>
+<li><strong>Decision Trees</strong>: Splits data based on Information Gain / Gini Impurity.</li>
+</ul>
+</li>
+</ul>
+<h3>Support Vector Machines (SVM)</h3>
+<ul>
+<li><strong>Goal</strong>: Find Hyperplane maximizing Margin.</li>
+<li><strong>Support Vectors</strong>: Points closest to the boundary.</li>
+<li><strong>Kernel Trick</strong>: Projects data to higher dimensions to separate non-linear data.</li>
+</ul>
+<hr />
+<h2>2. Unsupervised Learning</h2>
+<p>Finding patterns in Unlabeled Data ($X$).</p>
+<ul>
+<li><strong>Clustering</strong>: Grouping similar points.
+<ul>
+<li><strong>K-Means</strong>: Iteratively assigns points to nearest centroid. Sensitive to initialization.</li>
+<li><strong>Hierarchical</strong>: Top-down (Divisive) or Bottom-up (Agglomerative). Dendrograms.</li>
+</ul>
+</li>
+<li><strong>Dimensionality Reduction</strong>:
+<ul>
+<li><strong>PCA (Principal Component Analysis)</strong>: Projects data onto directions of maximum variance. Uses Eigenvectors of Covariance Matrix.</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h2>3. Model Evaluation</h2>
+<ul>
+<li><strong>Bias-Variance Tradeoff</strong>:
+<ul>
+<li><strong>High Bias</strong>: Underfitting (Too simple).</li>
+<li><strong>High Variance</strong>: Overfitting (Too complex, memorizes noise).</li>
+<li><strong>Goal</strong>: Balance both for low Generalization Error.</li>
+</ul>
+</li>
+<li><strong>Metrics</strong>:
+<ul>
+<li><strong>Precision</strong>: TP / (TP + FP)</li>
+<li><strong>Recall</strong>: TP / (TP + FN)</li>
+<li><strong>F1-Score</strong>: Harmonic Mean of Precision &amp; Recall.</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h3>🧪 Practice Question Tip</h3>
+<p><strong>Q</strong>: Which method handles Multicollinearity best?<br />
+<strong>Sol</strong>: <strong>PCA</strong> or <strong>Ridge Regression</strong>. PCA removes correlation by creating orthogonal components. Ridge penalizes large weights associated with correlated features.</p>
+
+    </body>
+    </html>
+    

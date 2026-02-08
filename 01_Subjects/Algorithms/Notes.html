@@ -1,0 +1,141 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>05_Algorithms.md</title>
+        <style>
+            body {
+                font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+                line-height: 1.6;
+                padding: 40px;
+                max-width: 900px;
+                margin: 0 auto;
+                color: #24292e;
+                font-size: 16px;
+            }
+            h1, h2, h3 { border-bottom: 1px solid #eaecef; padding-bottom: 0.3em; margin-top: 24px; }
+            code { background-color: #f6f8fa; padding: 0.2em 0.4em; border-radius: 3px; font-family: SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace; }
+            pre { background-color: #f6f8fa; padding: 16px; overflow: auto; border-radius: 3px; }
+            blockquote { border-left: 0.25em solid #dfe2e5; color: #6a737d; padding: 0 1em; }
+            
+            /* Enhanced Table Styling */
+            table { 
+                border-collapse: collapse; 
+                width: 100%; 
+                margin-bottom: 20px; 
+                margin-top: 20px;
+                box-shadow: 0 1px 3px rgba(0,0,0,0.1); 
+            }
+            th, td { 
+                padding: 12px 15px; 
+                border: 1px solid #e1e4e8; 
+                text-align: left; 
+            }
+            th { 
+                background-color: #f1f8ff; 
+                font-weight: 600; 
+                color: #24292e;
+                border-bottom: 2px solid #e1e4e8;
+            }
+            tr:nth-child(even) { background-color: #f8f8f8; }
+            tr:hover { background-color: #f1f1f1; }
+            a { color: #0366d6; text-decoration: none; }
+            a:hover { text-decoration: underline; }
+        </style>
+    </head>
+    <body>
+        <h1>💻 Day 5: DSA &amp; Algorithms (GATE DA)</h1>
+<blockquote>
+<p><strong>Weightage</strong>: ~10-12 Marks | <strong>Key Focus</strong>: Sorting, Hashing, Trees</p>
+</blockquote>
+<hr />
+<h2>1. Data Structures</h2>
+<ul>
+<li><strong>Arrays/Linked Lists</strong>: Basic storage.</li>
+<li><strong>Stacks ($LIFO$)</strong>: Used in Recursion, DFS.</li>
+<li><strong>Queues ($FIFO$)</strong>: Used in BFS.</li>
+<li><strong>Trees</strong>:
+<ul>
+<li><strong>BST (Binary Search Tree)</strong>: Left &lt; Root &lt; Right. Search $O(h)$.</li>
+<li><strong>Heap</strong>: Complete Binary Tree.
+<ul>
+<li><strong>Max-Heap</strong>: Root $\ge$ Children. $O(1)$ max.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>Hashing</strong>: Map keys to values. Collision resolution (Chaining, Open Addressing).</li>
+</ul>
+<hr />
+<h2>2. Algorithms</h2>
+<h3>Sorting</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">Algo</th>
+<th style="text-align:left">Best</th>
+<th style="text-align:left">Average</th>
+<th style="text-align:left">Worst</th>
+<th style="text-align:left">Stable?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left"><strong>Quick Sort</strong></td>
+<td style="text-align:left">$O(n \log n)$</td>
+<td style="text-align:left">$O(n \log n)$</td>
+<td style="text-align:left">$O(n^2)$</td>
+<td style="text-align:left">No</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Merge Sort</strong></td>
+<td style="text-align:left">$O(n \log n)$</td>
+<td style="text-align:left">$O(n \log n)$</td>
+<td style="text-align:left">$O(n \log n)$</td>
+<td style="text-align:left">Yes</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Heap Sort</strong></td>
+<td style="text-align:left">$O(n \log n)$</td>
+<td style="text-align:left">$O(n \log n)$</td>
+<td style="text-align:left">$O(n \log n)$</td>
+<td style="text-align:left">No</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Insertion</strong></td>
+<td style="text-align:left">$O(n)$</td>
+<td style="text-align:left">$O(n^2)$</td>
+<td style="text-align:left">$O(n^2)$</td>
+<td style="text-align:left">Yes</td>
+</tr>
+</tbody>
+</table>
+<h3>Graph Algorithms</h3>
+<ul>
+<li><strong>BFS</strong>: Shortest path in unweighted graph. Use Queue.</li>
+<li><strong>DFS</strong>: Cycle detection, Topological Sort. Use Stack/Recursion.</li>
+<li><strong>Dijkstra</strong>: Shortest path in weighted graph (Non-negative edges). Priority Queue ($O(E \log V)$).</li>
+</ul>
+<hr />
+<h2>3. Complexity Analysis</h2>
+<ul>
+<li><strong>Big-O ($O$)</strong>: Upper Bound (Worst Case).</li>
+<li><strong>Omega ($\Omega$)</strong>: Lower Bound (Best Case).</li>
+<li><strong>Theta ($\Theta$)</strong>: Tight Bound (Exact).</li>
+</ul>
+<p><strong>Master Theorem</strong>: Used for recurrences $T(n) = a T(n/b) + f(n)$.</p>
+<ol>
+<li>If $f(n)$ is smaller (polynomially), $T(n) = \Theta(n^{\log_b a})$.</li>
+<li>If $f(n)$ is similar, $T(n) = \Theta(n^{\log_b a} \log n)$.</li>
+<li>If $f(n)$ is larger, $T(n) = \Theta(f(n))$.</li>
+</ol>
+<hr />
+<h3>🧪 Practice Question Tip</h3>
+<p><strong>Q</strong>: Worst case time complexity to build a Heap from $n$ elements?<br />
+<strong>Sol</strong>: <strong>$O(n)$</strong>, NOT $O(n \log n)$. (Using optimized build-heap, not item-by-item insertion).</p>
+
+    </body>
+    </html>
+    
